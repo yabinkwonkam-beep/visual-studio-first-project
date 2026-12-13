@@ -1,7 +1,12 @@
 body{
-    background-color:rgb(7, 135, 209);
+    background-color:rgb(235, 136, 8);
     text-align:center;
 }
-h1{
-    color: rgb(7, 18, 65);
+button{
+    background-color:rgb(255, 145, 0);
+    width:100px;
+    height:60px;
+}
+p{
+    font-size:25px;
 }
